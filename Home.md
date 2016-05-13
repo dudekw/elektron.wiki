@@ -65,7 +65,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 ### Catkin_make
 1. Clone this repository<br/>
 `mkdir -p ~/rapp/robots/src`<br/>
-`cd rapp/robots/src`<br/>
+`cd ~rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
 
 2. Source ros distribution pkgs<br/>
@@ -83,7 +83,7 @@ catkin_make_isolated --install`
 ### Cmake
 1. Clone this repository<br/>
 `mkdir -p ~/rapp/robots/src`<br/>
-`cd rapp/robots/src`<br/>
+`cd ~rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
 
 2. Source ros distribution pkgs<br/>
