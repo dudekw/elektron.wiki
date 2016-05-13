@@ -1,24 +1,116 @@
 # Elektron robot packages
+## List of contents
+1. [Package contents](## Package contents)
+2. [Brief packages description](## Brief packages description)
+3. [Compilation and installation](## Compilation and installation)
+4. [Elektron launching scenarios](## Elektron launching scenarios)
 
+## Package contents
 Elektron robot is [Robot Programming and Pattern Recognition Group](http://robotyka.ia.pw.edu.pl/) mobile base. This repository encloses core Elektron robot packages:
-* [elektron_base](##elektron_base) -- basic robot ROS nodes,
-* elektron_bringup -- ROS .launch files,
-* elektron_msgs -- .msg and .srv files,
-* elektron_description -- robot and its sensors meshes, urdf, example occupancy maps 
-* elektron_simulation/elektron_gazebo -- gazebo .launch file, real effectors for gazebo
-* elektron_tower -- temporary pkg containing Tower real effector,
-* elektron_navigation -- navigation stack config files,
-* elektron_control -- ros_controllers config files for robot and gazebo,
-* rapp_api_elektron -- Elektron API interfacing, ROS services to RappRobots library, 
-* elektron_apps/elektron_Rapps -- Exemplary Rapps for Elektron robot 
+* [elektron_base](### elektron_base) - basic robot ROS nodes,
+* [elektron_bringup](### elektron_bringup) - ROS .launch files,
+* [elektron_msgs](### elektron_msgs) - .msg and .srv files,
+* [elektron_description](### elektron_description) - robot and its sensors meshes, urdf, example occupancy maps 
+* [elektron_gazebo](### elektron_gazebo) - gazebo .launch file, real effectors for gazebo
+* [elektron_tower](### elektron_tower) - temporary pkg containing Tower real effector,
+* [elektron_navigation](### elektron_navigation) - navigation stack config files,
+* [elektron_control](### elektron_control) - ros_controllers config files for robot and gazebo,
+* [rapp_api_elektron](### rapp_api_elektron) - Elektron API interfacing, ROS services to RappRobots library, 
+* [elektron_Rapps](### elektron_Rapps) - Exemplary Rapps for Elektron robot 
 
 and an metapackage elektron_pkgs.
 
-##elektron_base
+## Brief packages description
+1. [elektron_base](### elektron_base) - basic robot ROS nodes,
+2. [elektron_bringup](### elektron_bringup) - ROS .launch files,
+3. [elektron_msgs](### elektron_msgs) - .msg and .srv files,
+4. [elektron_description](### elektron_description) - robot and its sensors meshes, urdf, example occupancy maps 
+5. [elektron_gazebo](### elektron_gazebo) - gazebo .launch file, real effectors for gazebo
+6. [elektron_tower](### elektron_tower) - temporary pkg containing Tower real effector,
+7. [elektron_navigation](### elektron_navigation) - navigation stack config files,
+8. [elektron_control](### elektron_control) - ros_controllers config files for robot and gazebo,
+9. [rapp_api_elektron](### rapp_api_elektron) - Elektron API interfacing, ROS services to RappRobots library, 
+10. [elektron_Rapps](### elektron_Rapps) - Exemplary Rapps for Elektron robot 
+
+### elektron_base
 
 Contains core robot nodes grouped in subfolders: control_subsystem,
 virtual_effectors, virtual_receptors, real_receptors, real_effectors. The division is based on Embodied Agent approach []. There are separate real receptors and effectors for simulation and real robot. Appropriate nodes are being launched either supporting real robot environment:
 `roslaunch elektron_bringup elektron_robot`
 , or supporting gazebo simulation:
 `roslaunch elektron_gazebo elektron_world`
-  
+
+### elektron_bringup
+
+### elektron_msgs
+
+### elektron_description
+
+### elektron_gazebo
+
+### elektron_tower
+
+### elektron_navigation
+
+### elektron_control
+
+### rapp_api_elektron
+
+### elektron_Rapps
+
+## Compilation and installation
+1. [Catkin_make](### Catkin_make)
+2. [Cmake](### Cmake)
+
+### Catkin_make
+1. Clone this repository
+`mkdir -p ~/rapp/robots/src
+cd rapp/robots/src
+git clone https://github.com/dudekw/elektron.git`
+2. Source ros distribution pkgs
+`source /opt/ros/<your_distro>/setup.bash`
+3. If needed source RAPP-API:
+`source <path_to_rapp-api_install_dir>/setup.bash`
+_**following Rapp Project convention should be:**_
+`source ~/rapp/rapp-api/install/setup.bash`
+4. Build and install packages
+`cd ..
+catkin_make_isolated --install`
+
+### Cmake
+1. Get catkin tools
+`sudo apt-get install python-catkin-tools`
+2. Clone this repository
+`mkdir -p ~/rapp/robots/src
+cd rapp/robots/src
+git clone https://github.com/dudekw/elektron.git`
+3. Source ros distribution pkgs
+`source /opt/ros/<your_distro>/setup.bash`
+4. If needed source RAPP-API:
+`source <path_to_rapp-api_install_dir>/setup.bash`
+_**following Rapp Project convention should be:**_
+`source ~/rapp/rapp-api/install/setup.bash`
+5. Build and install packages
+`cd ..
+catkin init
+catkin config --install`
+
+## Elektron launching scenarios
+1. [Simulation](### Simulation)
+2. [Real robot](### Real robot)
+
+### Simulation
+1. Source elektron workspace:
+`source ~/rapp/robots/install/setup.bash`
+2. Source RAPP-API workspace (IF NEEDED):
+`source ~/rapp/rapp-api/install/setup.bash`
+3. Launch gazebo simulation:
+`roslaunch elektron_gazebo elektron_world.launch`
+ 
+### Real robot
+1. Source elektron workspace:
+`source ~/rapp/robots/install/setup.bash`
+2. Source RAPP-API workspace (IF NEEDED):
+`source ~/rapp/rapp-api/install/setup.bash`
+3. Launch gazebo simulation:
+`roslaunch elektron_bringup elektron_robot.launch`
