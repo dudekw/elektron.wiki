@@ -63,58 +63,42 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 2. [Cmake](#cmake)
 
 ### Catkin_make
-1. Clone this repository
+1. Clone this repository<br/>
+`mkdir -p ~/rapp/robots/src`<br/>
+`cd rapp/robots/src`<br/>
+`git clone https://github.com/dudekw/elektron.git`<br/>
 
-`mkdir -p ~/rapp/robots/src
+2. Source ros distribution pkgs<br/>
+`source /opt/ros/<your_distro>/setup.bash`<br/>
 
-cd rapp/robots/src
+3. If needed source RAPP-API:<br/>
+`source <path_to_rapp-api_install_dir>/setup.bash`<br/>
+> following Rapp Project convention should be:
+> `source ~/rapp/rapp-api/install/setup.bash`
 
-git clone https://github.com/dudekw/elektron.git`
-
-2. Source ros distribution pkgs
-
-`source /opt/ros/<your_distro>/setup.bash`
-
-3. If needed source RAPP-API:
-
-`source <path_to_rapp-api_install_dir>/setup.bash`
-
-_**following Rapp Project convention should be:**_
-
-`source ~/rapp/rapp-api/install/setup.bash`
-
-4. Build and install packages
-
+4. Build and install packages <br/>
 `cd ..
 catkin_make_isolated --install`
 
 ### Cmake
-1. Get catkin tools
+1. Clone this repository<br/>
+`mkdir -p ~/rapp/robots/src`<br/>
+`cd rapp/robots/src`<br/>
+`git clone https://github.com/dudekw/elektron.git`<br/>
 
-`sudo apt-get install python-catkin-tools`
+2. Source ros distribution pkgs<br/>
+`source /opt/ros/<your_distro>/setup.bash`<br/>
 
-2. Clone this repository
+3. If needed source RAPP-API:<br/>
+`source <path_to_rapp-api_install_dir>/setup.bash`<br/>
+> following Rapp Project convention should be:
+> `source ~/rapp/rapp-api/install/setup.bash`
 
-`mkdir -p ~/rapp/robots/src
-cd rapp/robots/src
-git clone https://github.com/dudekw/elektron.git`
-
-3. Source ros distribution pkgs
-
-`source /opt/ros/<your_distro>/setup.bash`
-
-4. If needed source RAPP-API:
-
-`source <path_to_rapp-api_install_dir>/setup.bash`
-
-_**following Rapp Project convention should be:**_
-
-`source ~/rapp/rapp-api/install/setup.bash`
-5. Build and install packages
-
-`cd ..
-catkin init
-catkin config --install`
+4. Build and install packages <br/>
+`cd ..`<br/>
+`catkin init`<br/>
+`catkin config --install`<br/>
+`catkin build`<br/>
 
 ## Elektron launching scenarios
 1. [Simulation](#simulation)
