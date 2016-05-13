@@ -1,11 +1,11 @@
 # Elektron robot packages
 ## List of contents
-1. [Package contents](#package-contents)
+1. [Repository contents](#repository-contents)
 2. [Brief packages description](#brief-packages-description)
 3. [Compilation and installation](#compilation-and-installation)
 4. [Elektron launching scenarios](#elektron-launching-scenarios)
 
-## Package contents
+## Repository contents
 Elektron robot is [Robot Programming and Pattern Recognition Group](http://robotyka.ia.pw.edu.pl/) mobile base. This repository encloses core Elektron robot packages:
 * [elektron_base](#elektron_base) - basic robot ROS nodes,
 * [elektron_bringup](#elektron_bringup) - ROS .launch files,
