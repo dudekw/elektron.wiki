@@ -67,6 +67,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
+`cd elektron`
 `git submodule init`<br/>
 `git submodule update`<br/>
 
@@ -87,6 +88,7 @@ catkin_make_isolated --install`
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
+`cd elektron`
 `git submodule init`<br/>
 `git submodule update`<br/>
 
