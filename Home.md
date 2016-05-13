@@ -1,4 +1,6 @@
 # Elektron robot packages
+<img src="http://robotyka.ia.pw.edu.pl/images/robots/elektron/thumb.jpg" alt="elektron_robot incon" align="right"  width="350" />
+
 ## List of contents
 1. [Repository contents](#repository-contents)
 2. [Brief packages description](#brief-packages-description)
