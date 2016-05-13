@@ -1,9 +1,9 @@
 # Elektron robot packages
 ## List of contents
-1. [Package contents](#Package contents)
-2. [Brief packages description](#Brief packages description)
-3. [Compilation and installation](#Compilation and installation)
-4. [Elektron launching scenarios](#Elektron launching scenarios)
+1. [Package contents](#package-contents)
+2. [Brief packages description](#brief-packages-description)
+3. [Compilation and installation](#compilation-and-installation)
+4. [Elektron launching scenarios](#elektron-launching-scenarios)
 
 ## Package contents
 Elektron robot is [Robot Programming and Pattern Recognition Group](http://robotyka.ia.pw.edu.pl/) mobile base. This repository encloses core Elektron robot packages:
@@ -59,8 +59,8 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 ### elektron_Rapps
 
 ## Compilation and installation
-1. [Catkin_make](### Catkin_make)
-2. [Cmake](### Cmake)
+1. [Catkin_make](#catkin_make)
+2. [Cmake](#cmake)
 
 ### Catkin_make
 1. Clone this repository
@@ -100,8 +100,8 @@ catkin init
 catkin config --install`
 
 ## Elektron launching scenarios
-1. [Simulation](### Simulation)
-2. [Real robot](### Real robot)
+1. [Simulation](#simulation)
+2. [Real robot](#real-robot)
 
 ### Simulation
 1. Source elektron workspace:
