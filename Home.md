@@ -65,36 +65,53 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 ### Catkin_make
 1. Clone this repository
 
-`mkdir -p ~/rapp/robots/src`
+`mkdir -p ~/rapp/robots/src
 
-`cd rapp/robots/src`
+cd rapp/robots/src
 
-`git clone https://github.com/dudekw/elektron.git`
+git clone https://github.com/dudekw/elektron.git`
 
 2. Source ros distribution pkgs
+
 `source /opt/ros/<your_distro>/setup.bash`
+
 3. If needed source RAPP-API:
+
 `source <path_to_rapp-api_install_dir>/setup.bash`
+
 _**following Rapp Project convention should be:**_
+
 `source ~/rapp/rapp-api/install/setup.bash`
+
 4. Build and install packages
+
 `cd ..
 catkin_make_isolated --install`
 
 ### Cmake
 1. Get catkin tools
+
 `sudo apt-get install python-catkin-tools`
+
 2. Clone this repository
+
 `mkdir -p ~/rapp/robots/src
 cd rapp/robots/src
 git clone https://github.com/dudekw/elektron.git`
+
 3. Source ros distribution pkgs
+
 `source /opt/ros/<your_distro>/setup.bash`
+
 4. If needed source RAPP-API:
+
 `source <path_to_rapp-api_install_dir>/setup.bash`
+
 _**following Rapp Project convention should be:**_
+
 `source ~/rapp/rapp-api/install/setup.bash`
 5. Build and install packages
+
 `cd ..
 catkin init
 catkin config --install`
@@ -105,16 +122,26 @@ catkin config --install`
 
 ### Simulation
 1. Source elektron workspace:
+
 `source ~/rapp/robots/install/setup.bash`
+
 2. Source RAPP-API workspace (IF NEEDED):
+
 `source ~/rapp/rapp-api/install/setup.bash`
+
 3. Launch gazebo simulation:
+
 `roslaunch elektron_gazebo elektron_world.launch`
  
 ### Real robot
 1. Source elektron workspace:
+
 `source ~/rapp/robots/install/setup.bash`
+
 2. Source RAPP-API workspace (IF NEEDED):
+
 `source ~/rapp/rapp-api/install/setup.bash`
+
 3. Launch gazebo simulation:
+
 `roslaunch elektron_bringup elektron_robot.launch`
