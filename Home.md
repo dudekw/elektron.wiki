@@ -67,7 +67,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
-`cd elektron`
+`cd elektron`<br/>
 `git submodule init`<br/>
 `git submodule update`<br/>
 
@@ -80,15 +80,15 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 > `source ~/rapp/rapp-api/install/setup.bash`
 
 4. Build and install packages <br/>
-`cd ..
-catkin_make_isolated --install`
+`cd ..` <br/>
+`catkin_make_isolated --install`<br/>
 
 ### Cmake
 1. Clone this repository<br/>
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
-`cd elektron`
+`cd elektron`<br/>
 `git submodule init`<br/>
 `git submodule update`<br/>
 
