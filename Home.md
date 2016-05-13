@@ -67,6 +67,8 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
+`git submodule init`<br/>
+`git submodule update`<br/>
 
 2. Source ros distribution pkgs<br/>
 `source /opt/ros/<your_distro>/setup.bash`<br/>
