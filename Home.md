@@ -16,7 +16,7 @@ Elektron robot is [Robot Programming and Pattern Recognition Group](http://robot
 * [elektron_navigation](#elektron_navigation) - navigation stack config files,
 * [elektron_control](#elektron_control) - ros_controllers config files for robot and gazebo,
 * [rapp_api_elektron](#rapp_api_elektron) - Elektron API interfacing, ROS services to RappRobots library, 
-* [elektron_Rapps](#elektron_Rapps) - Exemplary Rapps for Elektron robot 
+* [elektron_rapps](#elektron_rapps) - Exemplary Rapps for Elektron robot 
 
 and an metapackage elektron_pkgs.
 
@@ -30,15 +30,18 @@ and an metapackage elektron_pkgs.
 7. [elektron_navigation](#elektron_navigation) - navigation stack config files,
 8. [elektron_control](#elektron_control) - ros_controllers config files for robot and gazebo,
 9. [rapp_api_elektron](#rapp_api_elektron) - Elektron API interfacing, ROS services to RappRobots library, 
-10. [elektron_Rapps](#elektron_Rapps) - Exemplary Rapps for Elektron robot 
+10. [elektron_rapps](#elektron_rapps) - Exemplary Rapps for Elektron robot 
 
 ### elektron_base
 
 Contains core robot nodes grouped in subfolders: control_subsystem,
 virtual_effectors, virtual_receptors, real_receptors, real_effectors. The division is based on Embodied Agent approach []. There are separate real receptors and effectors for simulation and real robot. Appropriate nodes are being launched either supporting real robot environment:<br/>
-`roslaunch elektron_bringup elektron_robot`<br/>
+
+`roslaunch elektron_bringup elektron_robot.launch`<br/>
+
 , or supporting gazebo simulation:<br/>
-`roslaunch elektron_gazebo elektron_world`<br/>
+
+`roslaunch elektron_gazebo elektron_world.launch`<br/>
 
 ### elektron_bringup
 
@@ -56,7 +59,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 
 ### rapp_api_elektron
 
-### elektron_Rapps
+### elektron_rapps
 
 ## Compilation and installation
 1. [Catkin_make](#catkin_make)
@@ -123,6 +126,8 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 ### Real robot
 1. Source elektron workspace:<br/>
 `source ~/rapp/robots/install/setup.bash`<br/>
+> If compiled by [catkin_make](#catkin_make): 
+> `source ~/rapp/robots/install_isolated/setup.bash`
 
 2. Source RAPP-API workspace (IF NEEDED):<br/>
 `source ~/rapp/rapp-api/install/setup.bash`<br/>
