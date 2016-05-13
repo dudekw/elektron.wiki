@@ -1,7 +1,7 @@
 # Elektron robot packages
 
 Elektron robot is [Robot Programming and Pattern Recognition Group](http://robotyka.ia.pw.edu.pl/) mobile base. This repository encloses core Elektron robot packages:
-* elektron_base -- basic robot ROS nodes,
+* [elektron_base](##elektron_base) -- basic robot ROS nodes,
 * elektron_bringup -- ROS .launch files,
 * elektron_msgs -- .msg and .srv files,
 * elektron_description -- robot and its sensors meshes, urdf, example occupancy maps 
@@ -14,14 +14,11 @@ Elektron robot is [Robot Programming and Pattern Recognition Group](http://robot
 
 and an metapackage elektron_pkgs.
 
-## elektron_base
+##elektron_base
 
 Contains core robot nodes grouped in subfolders: control_subsystem,
 virtual_effectors, virtual_receptors, real_receptors, real_effectors. The division is based on Embodied Agent approach []. There are separate real receptors and effectors for simulation and real robot. Appropriate nodes are being launched either supporting real robot environment:
-
 `roslaunch elektron_bringup elektron_robot`
-
 , or supporting gazebo simulation:
-
 `roslaunch elektron_gazebo elektron_world`
   
