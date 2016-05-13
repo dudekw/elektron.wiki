@@ -35,10 +35,10 @@ and an metapackage elektron_pkgs.
 ### elektron_base
 
 Contains core robot nodes grouped in subfolders: control_subsystem,
-virtual_effectors, virtual_receptors, real_receptors, real_effectors. The division is based on Embodied Agent approach []. There are separate real receptors and effectors for simulation and real robot. Appropriate nodes are being launched either supporting real robot environment:
-`roslaunch elektron_bringup elektron_robot`
-, or supporting gazebo simulation:
-`roslaunch elektron_gazebo elektron_world`
+virtual_effectors, virtual_receptors, real_receptors, real_effectors. The division is based on Embodied Agent approach []. There are separate real receptors and effectors for simulation and real robot. Appropriate nodes are being launched either supporting real robot environment:<br/>
+`roslaunch elektron_bringup elektron_robot`<br/>
+, or supporting gazebo simulation:<br/>
+`roslaunch elektron_gazebo elektron_world`<br/>
 
 ### elektron_bringup
 
@@ -105,27 +105,21 @@ catkin_make_isolated --install`
 2. [Real robot](#real-robot)
 
 ### Simulation
-1. Source elektron workspace:
+1. Source elektron workspace:<br/>
+`source ~/rapp/robots/install/setup.bash`<br/>
 
-`source ~/rapp/robots/install/setup.bash`
+2. Source RAPP-API workspace (IF NEEDED):<br/>
+`source ~/rapp/rapp-api/install/setup.bash`<br/>
 
-2. Source RAPP-API workspace (IF NEEDED):
-
-`source ~/rapp/rapp-api/install/setup.bash`
-
-3. Launch gazebo simulation:
-
-`roslaunch elektron_gazebo elektron_world.launch`
+3. Launch gazebo simulation:<br/>
+`roslaunch elektron_gazebo elektron_world.launch`<br/>
  
 ### Real robot
-1. Source elektron workspace:
+1. Source elektron workspace:<br/>
+`source ~/rapp/robots/install/setup.bash`<br/>
 
-`source ~/rapp/robots/install/setup.bash`
+2. Source RAPP-API workspace (IF NEEDED):<br/>
+`source ~/rapp/rapp-api/install/setup.bash`<br/>
 
-2. Source RAPP-API workspace (IF NEEDED):
-
-`source ~/rapp/rapp-api/install/setup.bash`
-
-3. Launch gazebo simulation:
-
-`roslaunch elektron_bringup elektron_robot.launch`
+3. Launch gazebo simulation:<br/>
+`roslaunch elektron_bringup elektron_robot.launch`<br/>
