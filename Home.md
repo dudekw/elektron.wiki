@@ -64,10 +64,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 ### elektron_rapps
 
 ## Compilation and installation
-1. [Catkin_make](#catkin_make)
-2. [Cmake](#cmake)
 
-### Catkin_make
 1. Clone this repository<br/>
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
@@ -76,40 +73,25 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `git submodule init`<br/>
 `git submodule update`<br/>
 
-2. Source ros distribution pkgs<br/>
+2. Install catkin tools:<br/>
+`sudo apt-get install python-catkin-tools`
+
+3. Source ros distribution pkgs<br/>
 `source /opt/ros/<your_distro>/setup.bash`<br/>
 
-3. If needed source RAPP-API:<br/>
+4. If needed source RAPP-API:<br/>
 `source <path_to_rapp-api_install_dir>/setup.bash`<br/>
 > following Rapp Project convention should be:
 > `source ~/rapp/rapp-api/install/setup.bash`
 
-4. Build and install packages <br/>
-`cd ..` <br/>
-`catkin_make_isolated --install`<br/>
-
-### Cmake
-1. Clone this repository<br/>
-`mkdir -p ~/rapp/robots/src`<br/>
-`cd ~/rapp/robots/src`<br/>
-`git clone https://github.com/dudekw/elektron.git`<br/>
-`cd elektron`<br/>
-`git submodule init`<br/>
-`git submodule update`<br/>
-
-2. Source ros distribution pkgs<br/>
-`source /opt/ros/<your_distro>/setup.bash`<br/>
-
-3. If needed source RAPP-API:<br/>
-`source <path_to_rapp-api_install_dir>/setup.bash`<br/>
-> following Rapp Project convention should be:
-> `source ~/rapp/rapp-api/install/setup.bash`
-
-4. Build and install packages <br/>
+5. Build and install packages <br/>
 `cd ..`<br/>
 `catkin init`<br/>
 `catkin config --install`<br/>
 `catkin build`<br/>
+> You can build and install packages also using _catkin_make_isolated_: <br/>
+> `cd ~/rapp/robots` <br/>
+> `catkin_make_isolated --install`<br/>
 
 ## Elektron launching scenarios
 1. [Simulation](#simulation)
