@@ -65,10 +65,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 ### elektron_rapps
 
 ## Compilation and installation
-1. install _gazebo_ros_pkgs_ pkg:<br/>
-`sudo apt-get install ros-<your_distro>-gazebo-ros-pkgs`<br/>
-
-2. Clone this repository<br/>
+1. Clone this repository<br/>
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
@@ -80,18 +77,18 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 > **, call:**<br/>
 > `git submodule update --init -- gazebo_ros_pkgs elektron_base/real_effectors/src/nf elektron_base/real_effectors/src/serialcomm`
 
-3. Install catkin tools:<br/>
+2. Install catkin tools:<br/>
 `sudo apt-get install python-catkin-tools`
 
-4. Source ros distribution pkgs<br/>
+3. Source ros distribution pkgs<br/>
 `source /opt/ros/<your_distro>/setup.bash`<br/>
 
-5. If repo contains _rapp-api-elektron_ submodule, source RAPP-API:<br/>
+4. If repo contains _rapp-api-elektron_ submodule, source RAPP-API:<br/>
 `source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
 > following Rapp Project convention should be:
 > `source ~/rapp/rapp-api/install/setup.bash`
 
-6. Build and install packages <br/>
+5. Build and install packages <br/>
 `cd ..`<br/>
 `catkin init`<br/>
 `catkin config --install`<br/>
