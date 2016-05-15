@@ -15,7 +15,7 @@ Elektron robot is [Robot Programming and Pattern Recognition Group](http://robot
 * [elektron_msgs](#elektron_msgs) - .msg and .srv files,
 * [elektron_description](#elektron_description) - robot and its sensors meshes, urdf, example occupancy maps 
 * [elektron_gazebo](#elektron_gazebo) - gazebo .launch file, real effectors for gazebo
-* [elektron_tower](#elektron_tower) - temporary pkg containing Tower real effector,
+* [elektron_tower](#elektron_tower) - Elektron tower real effector controller,
 * [elektron_navigation](#elektron_navigation) - navigation stack config files,
 * [elektron_control](#elektron_control) - ros_controllers config files for robot and gazebo,
 * [rapp_api_elektron](#rapp_api_elektron) - Elektron API interfacing, ROS services to RappRobots library, 
@@ -24,16 +24,6 @@ Elektron robot is [Robot Programming and Pattern Recognition Group](http://robot
 and an metapackage elektron_pkgs.
 
 ## Brief packages description
-1. [elektron_base](#elektron_base) - basic robot ROS nodes,
-2. [elektron_bringup](#elektron_bringup) - ROS .launch files,
-3. [elektron_msgs](#elektron_msgs) - .msg and .srv files,
-4. [elektron_description](#elektron_description) - robot and its sensors meshes, urdf, example occupancy maps 
-5. [elektron_gazebo](#elektron_gazebo) - gazebo .launch file, real effectors for gazebo
-6. [elektron_tower](#elektron_tower) - temporary pkg containing Tower real effector,
-7. [elektron_navigation](#elektron_navigation) - navigation stack config files,
-8. [elektron_control](#elektron_control) - ros_controllers config files for robot and gazebo,
-9. [rapp_api_elektron](#rapp_api_elektron) - Elektron API interfacing, ROS services to RappRobots library, 
-10. [elektron_rapps](#elektron_rapps) - Exemplary Rapps for Elektron robot 
 
 ### elektron_base
 
