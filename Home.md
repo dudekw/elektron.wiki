@@ -47,22 +47,44 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `roslaunch elektron_gazebo elektron_world.launch`<br/>
 
 ### elektron_bringup
+Contains Elektron robot launch files. There are two core launching files: 
+* elektron_robot.launch - starts complex real elektron robot system,
+* elektron_minimal.launch - starts only Elektron base ROS nodes and sensor nodes,
+
+In launch/include directory, there are core launch files.
 
 ### elektron_msgs
+Defines Elektron robot communication interfaces. It contains .msg and .srv files.  
 
 ### elektron_description
+Specifies Elektron robot compartments and their phisical parameters. This package contains:
+* `meshes` - 3D models of Elektron sensors and Elektron base,
+* `robots` - Possible elektron base configuration descriptions,
+* `urdf` - Sensors and other compartments of Elektron base macros,
 
 ### elektron_gazebo
+Enables simulation of Elektron robot in gazebo simulator. Contains launch files, scripts and exemplary worlds.  **Supported Gazebo version > 5**.
 
 ### elektron_tower
+Elektron tower core driver. Publishes ROS service of _moveTower_ type to control Elektron tower device. The device address is specified in param/elektron_tower.yaml file.  
 
+Exemplary console call:<br/>
+```
+rosservice call /re_moveTowerJoint "yaw: 1.0
+pitch: 2.0
+moveJoints:
+- 'yaw'" 
+```
+**This call will set only yaw orientation of tower**. One needs to specify joints names in _moveJoints_ element. Controller will set joints that were specified in _moveJoints_ field only.
+ 
 ### elektron_navigation
-
+_To do_
 ### elektron_control
-
+_To do_
 ### rapp_api_elektron
-
+_To do_
 ### elektron_rapps
+_To do_
 
 ## Compilation and installation
 1. Clone this repository<br/>
