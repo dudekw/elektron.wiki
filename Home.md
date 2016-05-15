@@ -72,7 +72,6 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `git clone https://github.com/dudekw/elektron.git`<br/>
 `cd elektron`<br/>
 `git submodule update --init`<br/>
-
 **Attention!** <br/>
 > **If you don't need _rapp-api-elektron_ pkg instead of:**<br/>
 > `git submodule update --init`<br/>
