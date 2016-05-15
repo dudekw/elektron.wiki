@@ -78,7 +78,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 > **If you don't need _rapp-api-elektron_ pkg instead of:**<br/>
 > `git submodule update --init`<br/>
 > **, call:**<br/>
-> `git submodule update --init -- elektron_base/real_effectors/src/nf elektron_base/real_effectors/src/serialcomm`
+> `git submodule update --init -- gazebo_ros_pkgs elektron_base/real_effectors/src/nf elektron_base/real_effectors/src/serialcomm`
 
 3. Install catkin tools:<br/>
 `sudo apt-get install python-catkin-tools`
