@@ -6,6 +6,7 @@
 2. [Brief packages description](#brief-packages-description)
 3. [Compilation and installation](#compilation-and-installation)
 4. [Elektron launching scenarios](#elektron-launching-scenarios)
+5. [Elektron movies](http://robotyka.ia.pw.edu.pl/robots/elektron/)
 
 ## Repository contents
 Elektron robot is [Robot Programming and Pattern Recognition Group](http://robotyka.ia.pw.edu.pl/) mobile base. This repository encloses core Elektron robot packages:
@@ -70,8 +71,13 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
 `cd elektron`<br/>
-`git submodule init`<br/>
-`git submodule update`<br/>
+`git submodule update --init`<br/>
+
+**Attention!** <br/>
+> **If you don't need _rapp-api-elektron_ pkg instead of:**<br/>
+> `git submodule update --init`<br/>
+> **, call:**<br/>
+> `git submodule update --init -- gazebo_ros_pkgs elektron_base/real_effectors/src/nf elektron_base/real_effectors/src/serialcomm`
 
 2. Install catkin tools:<br/>
 `sudo apt-get install python-catkin-tools`
@@ -79,8 +85,8 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 3. Source ros distribution pkgs<br/>
 `source /opt/ros/<your_distro>/setup.bash`<br/>
 
-4. If needed source RAPP-API:<br/>
-`source <path_to_rapp-api_install_dir>/setup.bash`<br/>
+4. If repo contains _rapp-api-elektron_ submodule, source RAPP-API:<br/>
+`source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
 > following Rapp Project convention should be:
 > `source ~/rapp/rapp-api/install/setup.bash`
 
@@ -89,7 +95,7 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 `catkin init`<br/>
 `catkin config --install`<br/>
 `catkin build`<br/>
-> You can build and install packages also using _catkin_make_isolated_: <br/>
+> You can build and install packages using _catkin_make_isolated_ also: <br/>
 > `cd ~/rapp/robots` <br/>
 > `catkin_make_isolated --install`<br/>
 
@@ -101,8 +107,8 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 1. Source elektron workspace:<br/>
 `source ~/rapp/robots/install/setup.bash`<br/>
 
-2. Source RAPP-API workspace (IF NEEDED):<br/>
-`source ~/rapp/rapp-api/install/setup.bash`<br/>
+2. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
+`source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
 
 3. Launch gazebo simulation:<br/>
 `roslaunch elektron_gazebo elektron_world.launch`<br/>
@@ -113,8 +119,8 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 > If compiled by [catkin_make](#catkin_make): 
 > `source ~/rapp/robots/install_isolated/setup.bash`
 
-2. Source RAPP-API workspace (IF NEEDED):<br/>
-`source ~/rapp/rapp-api/install/setup.bash`<br/>
+2. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
+`source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
 
 3. Launch gazebo simulation:<br/>
 `roslaunch elektron_bringup elektron_robot.launch`<br/>
