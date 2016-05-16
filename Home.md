@@ -80,7 +80,7 @@ _To do_
 **If you are going to use this repository in RAPP Project applications developement, I suggest to download and run following installation script:**<br/>
 `wget -O install-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/install-elektron.sh`<br/>
 `./install-elektron.sh`<br/>
-This script needs sudo permissions, so you may want to check the scripts instructions.
+It installs Elektron, rapp-api and rapp-robots-api repositories. This script needs sudo permissions, so you may want to check the scripts instructions.
 
 Otherwise follow these instructions:<br/>
 
