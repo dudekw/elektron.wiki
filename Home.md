@@ -101,7 +101,7 @@ _To do_
 > `source ~/rapp/rapp-api/install/setup.bash`
 
 5. Build and install packages <br/>
-`cd ..`<br/>
+`cd ../..`<br/>
 `catkin init`<br/>
 `catkin config --install`<br/>
 `catkin build`<br/>
