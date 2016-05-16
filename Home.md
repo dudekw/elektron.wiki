@@ -77,6 +77,13 @@ _To do_
 _To do_
 
 ## Compilation and installation
+**If you are going to use this repository in RAPP Project applications developement, I suggest to download and run following installation script:**<br/>
+`wget -O install-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/install-elektron.sh`<br/>
+`./install-elektron.sh`<br/>
+This script needs sudo permissions, so you may want to check the scripts instructions.
+
+Otherwise follow these instructions:<br/>
+
 1. Clone this repository<br/>
 `mkdir -p ~/rapp/robots/src`<br/>
 `cd ~/rapp/robots/src`<br/>
