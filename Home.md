@@ -39,6 +39,8 @@ virtual_effectors, virtual_receptors, real_receptors, real_effectors. The divisi
 ### elektron_bringup
 Contains Elektron robot launch files. There are two core launching files: 
 * elektron_robot.launch - starts complex real elektron robot system,
+
+
 * elektron_minimal.launch - starts only Elektron base ROS nodes and sensor nodes,
 
 In launch/include directory, there are core launch files.
