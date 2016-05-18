@@ -90,12 +90,12 @@ Otherwise follow these instructions:<br/>
 `cd ~/rapp/robots/src`<br/>
 `git clone https://github.com/dudekw/elektron.git`<br/>
 `cd elektron`<br/>
-`git submodule update --init`<br/>
+`git submodule update --init -- gazebo_ros_pkgs elektron_base/real_effectors/src/nf elektron_base/real_effectors/src/serialcomm`<br/>
 **Attention!** <br/>
-> **If you don't need _rapp-api-elektron_ pkg instead of:**<br/>
-> `git submodule update --init`<br/>
-> **, call:**<br/>
-> `git submodule update --init -- gazebo_ros_pkgs elektron_base/real_effectors/src/nf elektron_base/real_effectors/src/serialcomm`
+> **If you need _rapp-api-elektron_ pkg, you need to call additionally:**<br/>
+> `git submodule update --init --  rapp-api-elektron`
+> **If you need _netusb_camera_driver_ pkg, you need to call additionally:**<br/>
+> `git submodule update --init -- netusb_camera_driver`
 
 2. Install catkin tools:<br/>
 `sudo apt-get install python-catkin-tools`
