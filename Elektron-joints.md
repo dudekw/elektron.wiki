@@ -1,6 +1,6 @@
 #Elektron joints
 
-Current implementation allows only position control of whole Elektron base and position control of head joints: "head_yaw_revolute_joint_${tower_id}" and "head_pitch_revolute_joint_${tower_id}". Therefore, available /rapp_moveJoint service input joints are: "head_yaw" and "head_pitch" accordingly. 
+Current implementation allows only position control of whole Elektron base and position control of head joints: "_head_yaw_revolute_joint_${tower_id}_" and "_head_pitch_revolute_joint_${tower_id}_". Therefore, available **/rapp_moveJoint**_ service input joints are: "_head_yaw_" and "_head_pitch_" accordingly. 
 
 ![elektron_joint_chain](https://raw.githubusercontent.com/dudekw/elektron/master/wiki/pics/ELEKTRON_frames.png)
 
