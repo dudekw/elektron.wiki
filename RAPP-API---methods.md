@@ -1,0 +1,1 @@
+RAPP API methods are described in [rapp-api-elektron](https://github.com/dudekw/rapp-api-elektron) repository [wiki](https://github.com/dudekw/rapp-api-elektron/wiki)
