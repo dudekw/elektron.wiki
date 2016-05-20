@@ -7,7 +7,7 @@
 3. [Compilation and installation](#compilation-and-installation)
 4. [Elektron launching scenarios](#elektron-launching-scenarios)
 5. <a href="http://robotyka.ia.pw.edu.pl/robots/elektron/" target="_blank">Elektron movies</a>
-6. ROS interfaces
+6. [ROS interfaces](https://github.com/dudekw/elektron/wiki/#ros-interfaces)
 
 ## Repository contents
 Elektron robot is [Robot Programming and Pattern Recognition Group](http://robotyka.ia.pw.edu.pl/) mobile base. This repository encloses core Elektron robot packages:
