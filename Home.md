@@ -125,25 +125,27 @@ Otherwise follow these instructions:<br/>
 2. [Real robot](#real-robot)
 
 ### Simulation
-1. Source elektron workspace:<br/>
-`source ~/rapp/robots/install/setup.bash`<br/>
-
-2. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
+1. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
 `source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
+> following Rapp Project convention should be: <br/>
+> `source ~/rapp/rapp-api/install/setup.bash`
+
+2. Source elektron workspace:<br/>
+`source ~/rapp/robots/install/setup.bash`<br/>
 
 3. Launch gazebo simulation:<br/>
 `roslaunch elektron_gazebo elektron_world.launch`<br/>
  
 ### Real robot
-1. Source elektron workspace:<br/>
-`source ~/rapp/robots/install/setup.bash`<br/>
-> If compiled by [catkin_make](#catkin_make): <br/>
-> `source ~/rapp/robots/install_isolated/setup.bash`
-
-2. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
+1. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
 `source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
 > following Rapp Project convention should be: <br/>
 > `source ~/rapp/rapp-api/install/setup.bash`
+
+2. Source elektron workspace:<br/>
+`source ~/rapp/robots/install/setup.bash`<br/>
+> If compiled by [catkin_make](#catkin_make): <br/>
+> `source ~/rapp/robots/install_isolated/setup.bash`
 
 3. Launch gazebo simulation:<br/>
 `roslaunch elektron_bringup elektron_robot.launch`<br/>
