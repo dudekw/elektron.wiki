@@ -107,7 +107,7 @@ Otherwise follow these instructions:<br/>
 
 4. If repo contains _rapp-api-elektron_ submodule, source RAPP-API:<br/>
 `source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
-> following Rapp Project convention should be:
+> following Rapp Project convention should be:<br/>
 > `source ~/rapp/rapp-api/install/setup.bash`
 
 5. Build and install packages <br/>
@@ -136,11 +136,13 @@ Otherwise follow these instructions:<br/>
 ### Real robot
 1. Source elektron workspace:<br/>
 `source ~/rapp/robots/install/setup.bash`<br/>
-> If compiled by [catkin_make](#catkin_make): 
+> If compiled by [catkin_make](#catkin_make): <br/>
 > `source ~/rapp/robots/install_isolated/setup.bash`
 
 2. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
 `source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
+> following Rapp Project convention should be: <br/>
+> `source ~/rapp/rapp-api/install/setup.bash`
 
 3. Launch gazebo simulation:<br/>
 `roslaunch elektron_bringup elektron_robot.launch`<br/>
