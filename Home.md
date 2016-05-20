@@ -149,8 +149,8 @@ Otherwise follow these instructions:<br/>
 `roslaunch elektron_bringup elektron_robot.launch`<br/>
 
 ## ROS interfaces
-[Topics](https://github.com/dudekw/elektron/wiki/#Topics)
-[Services](https://github.com/dudekw/elektron/wiki/#Services)
+1. [Topics](https://github.com/dudekw/elektron/wiki/#topics)<br/>
+2. [Services](https://github.com/dudekw/elektron/wiki/#services)<br/>
 
 Enabled ROS Interfaces for default launch configuration of Elektron robot **SIMULATOR**:
 
