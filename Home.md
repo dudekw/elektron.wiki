@@ -85,6 +85,10 @@ _To do_
 `chmod +x install-elektron.sh`<br/>
 `./install-elektron.sh`<br/>
 It installs Elektron, rapp-api and rapp-robots-api repositories. This script needs sudo permissions, so you may want to check the scripts instructions.
+> To update rapp workspaces run:<br/>
+> `wget -O update-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/update-elektron.sh`<br/>
+> `chmod +x update-elektron.sh`<br/>
+> `./update-elektron.sh`<br/>
 
 Otherwise follow these instructions:<br/>
 
