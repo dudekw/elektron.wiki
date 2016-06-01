@@ -15,7 +15,7 @@ Basic configuration of the platform can be equipped with some add-ons and additi
 
 The robot software is based on the Robot Operating System ([ROS](http://www.ros.org/)). Detiled software description is presented in [software](https://github.com/dudekw/elektron/wiki/#hardware) section. 
 
-This repository consists of several packages that enclose not only Elektron robot functionality, but it's simulator also. Packages enable twofold launch mode. First can only be started on the physical Elektron robot hardware ([link](https://github.com/dudekw/elektron/wiki/Compilation,-installation,-launch-modes#physical-robot)) and the the second on an external machine as a simulation ([link](https://github.com/dudekw/elektron/wiki/Compilation,-installation,-launch-modes#simulation)).
+This repository consists of several packages that enclose Elektron robot functionality and enables the robot simulation. Depending on the compilation and installation configuration ([compile&install](https://github.com/dudekw/elektron/wiki/Compilation,-installation,-launch-modes#compilation-and-installation)), two kinds of software launch modes are enabled. First can be started on the physical Elektron robot hardware only ([link](https://github.com/dudekw/elektron/wiki/Compilation,-installation,-launch-modes#physical-robot)) and the second on an external machine as a simulation ([link](https://github.com/dudekw/elektron/wiki/Compilation,-installation,-launch-modes#simulation)).
 
  
 ## Elektron description
