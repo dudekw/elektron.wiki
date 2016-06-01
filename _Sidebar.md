@@ -1,4 +1,4 @@
-[Home](https://github.com/dudekw/elektron/wiki)
+[Elektron robot](https://github.com/dudekw/elektron/wiki)
 
 [Elektron joints](https://github.com/dudekw/elektron/wiki/Elektron-joints)
 
