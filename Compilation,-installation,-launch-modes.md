@@ -49,7 +49,7 @@ Otherwise follow these instructions:<br/>
 
 ## Elektron launch modes
 1. [Simulation](#simulation)
-2. [Phisical robot](#phisical-robot)
+2. [Physical robot](#physical-robot)
 
 ### Simulation
 1. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
@@ -63,7 +63,7 @@ Otherwise follow these instructions:<br/>
 3. Launch gazebo simulation:<br/>
 `roslaunch elektron_gazebo elektron_world.launch`<br/>
  
-### Phisical robot
+### Physical robot
 1. Source RAPP-API workspace **(IF repo contains _rapp-api-elektron_ submodule)**:<br/>
 `source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
 > following Rapp Project convention should be: <br/>
