@@ -11,8 +11,13 @@
 
 Elektron is a differential driven robot platform, that was developed by Robot Programming and Pattern Recognition Group ([www](http://robotyka.ia.pw.edu.pl)). 
 <img src="http://robotyka.ia.pw.edu.pl/images/robots/elektron/thumb.jpg" alt="elektron_robot incon" align="right"  width="350" />
+Basic configuration of the platform can be equipped with some add-ons and additional sensors, that are described in [hardware](https://github.com/dudekw/elektron/wiki/#hardware) section.
 
+The robot software is based on the Robot Operating System ([ROS](http://www.ros.org/)). Detiled software description is presented in [software](https://github.com/dudekw/elektron/wiki/#hardware) section. 
 
+This repository consists of several packages that enclose not only Elektron robot functionality, but it's simulator also. Packages enable twofold launch mode. First can only be started on the physical Elektron robot hardware () and the can be started on external machine as a simulation ().
+
+ 
 ## Elektron description
 
 ### Hardware
