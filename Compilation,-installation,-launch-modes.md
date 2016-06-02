@@ -3,49 +3,54 @@
 2. [Elektron launch modes](#elektron-launch-modes)
 
 ## Compilation and installation
-**If you are going to use this repository in RAPP Project applications developement, I suggest to download and run following installation script:**<br/>
-`wget -O install-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/install-elektron.sh`<br/>
-`chmod +x install-elektron.sh`<br/>
-`./install-elektron.sh`<br/>
-It installs Elektron, rapp-api and rapp-robots-api repositories. This script needs sudo permissions, so you may want to check the scripts instructions.
+**If you are going to use this repository in RAPP Project applications developement, I suggest to download and run one of the following installation scripts:**<br/>
+
+ * For simulation mode:<br/>
+   * `wget -O install-rapp-elektron-simulator.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/install-rapp-elektron-simulator.sh`<br/>
+   * `chmod +x install-rapp-elektron-simulator.sh`<br/>
+   * `./install-rapp-elektron-simulator.sh`<br/>
+
+ * For physical robot:<br/>
+   * `wget -O install-rapp-elektron-physical.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/install-rapp-elektron-physical.sh`<br/>
+   * `chmod +x install-rapp-elektron-physical.sh`<br/>
+   * `./install-rapp-elektron-physical.sh`<br/>
+
+The scripts install following repositories:
+ * [elektron](https://github.com/dudekw/elektron/wiki) (with its submodules),
+ * [rapp-api](https://github.com/rapp-project/rapp-api/tree/wut),
+ * [rapp-robots-api](https://github.com/rapp-project/rapp-robots-api/tree/cpp),
+ * [rapp-cloud-api](https://github.com/maciek-slon/rapp-cloud-api),
+ * [rapp_sample](https://github.com/maciek-slon/rapp_sample).
+
+These scripts need sudo permissions, so you may want to check their instructions.
 > To update rapp workspaces run:<br/>
-> `wget -O update-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/update-elektron.sh`<br/>
+> **for simulation mode**:<br/>
+> `wget -O update-rapp-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/update-rapp-elektron-simulator.sh`<br/>
+> **for physical robot**:<br/>
+> `wget -O update-rapp-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/update-rapp-elektron-physical.sh`<br/>
+> and then: <br/>
+> `chmod +x update-rapp-elektron.sh`<br/>
+> `./update-rapp-elektron.sh`<br/>
+
+**To compile and install only this repository with its submodules run:**
+ * For simulation mode:<br/>
+   * `wget -O install-elektron-simulator.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/install-elektron-simulator.sh`<br/>
+   * `chmod +x install-elektron-simulator.sh`<br/>
+   * `./install-elektron-simulator.sh`<br/>
+
+ * For physical robot:<br/>
+   * `wget -O install-elektron-physical.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/install-elektron-physical.sh`<br/>
+   * `chmod +x install-elektron-physical.sh`<br/>
+   * `./install-elektron-physical.sh`<br/>
+
+> To update this repository run:<br/>
+> **for simulation mode**:<br/>
+> `wget -O update-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/update-elektron-simulator.sh`<br/>
+> **for physical robot**:<br/>
+> `wget -O update-elektron.sh https://raw.githubusercontent.com/dudekw/elektron/master/env-conf/update-elektron-physical.sh`<br/>
+> and then: <br/>
 > `chmod +x update-elektron.sh`<br/>
 > `./update-elektron.sh`<br/>
-
-Otherwise follow these instructions:<br/>
-
-1. Clone this repository<br/>
-`mkdir -p ~/rapp/robots/src`<br/>
-`cd ~/rapp/robots/src`<br/>
-`git clone https://github.com/dudekw/elektron.git`<br/>
-`cd elektron`<br/>
-`git submodule update --init -- gazebo_ros_pkgs elektron_base/real_effectors/src/nf elektron_base/real_effectors/src/serialcomm`<br/>
-**Attention!** <br/>
-> **If you need _rapp-api-elektron_ pkg, you need to call additionally:**<br/>
-> `git submodule update --init --  rapp-api-elektron`
-> **If you need _netusb_camera_driver_ pkg, you need to call additionally:**<br/>
-> `git submodule update --init -- netusb_camera_driver`
-
-2. Install catkin tools:<br/>
-`sudo apt-get install python-catkin-tools`
-
-3. Source ros distribution pkgs<br/>
-`source /opt/ros/<your_distro>/setup.bash`<br/>
-
-4. If repo contains _rapp-api-elektron_ submodule, source RAPP-API:<br/>
-`source <path_to_RAPP-API_install_dir>/setup.bash`<br/>
-> following Rapp Project convention should be:<br/>
-> `source ~/rapp/rapp-api/install/setup.bash`
-
-5. Build and install packages <br/>
-`cd ../..`<br/>
-`catkin init`<br/>
-`catkin config --install`<br/>
-`catkin build`<br/>
-> You can build and install packages using _catkin_make_isolated_ also: <br/>
-> `cd ~/rapp/robots` <br/>
-> `catkin_make_isolated --install`<br/>
 
 ## Elektron launch modes
 1. [Simulation](#simulation)
