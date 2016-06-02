@@ -4,15 +4,15 @@
 
 ## Repository contents
 Elektron robot is [Robot Programming and Pattern Recognition Group](http://robotyka.ia.pw.edu.pl/) mobile base. This repository encloses core Elektron robot packages:
-* [elektron_base](#elektron_base) - basic robot ROS nodes,
+* [elektron_base](#elektron_base) - basic ROS nodes of the robot (with submodule [elektron-real-effectors](https://github.com/dudekw/elektron-real-effectors/wiki)),
 * [elektron_bringup](#elektron_bringup) - ROS .launch files,
 * [elektron_msgs](#elektron_msgs) - .msg and .srv files,
 * [elektron_description](#elektron_description) - robot and its sensors meshes, urdf, example occupancy maps 
-* [elektron_gazebo](#elektron_gazebo) - gazebo .launch file, real effectors for gazebo
+* [elektron-simulation](#elektron-simulation) - it's a submodule that consists of gazebo launch and world files, it also provides real effectors for gazebo,
 * [elektron_tower](#elektron_tower) - Elektron tower real effector controller,
 * [elektron_navigation](#elektron_navigation) - navigation stack config files,
 * [elektron_control](#elektron_control) - ros_controllers config files for robot and gazebo,
-* [rapp_api_elektron](#rapp_api_elektron) - Elektron API interfacing, ROS services to RappRobots library, 
+* [rapp_api_elektron](https://github.com/dudekw/rapp-api-elektron/wiki) - Elektron API interface to RappRobots library, 
 * [elektron_rapps](#elektron_rapps) - Exemplary Rapps for Elektron robot 
 
 and an metapackage elektron_pkgs.
@@ -22,7 +22,7 @@ and an metapackage elektron_pkgs.
 ### elektron_base
 
 Contains core robot nodes grouped in subfolders: control_subsystem,
-virtual_effectors, virtual_receptors, real_receptors, real_effectors. The division is based on Embodied Agent approach []. There are separate real receptors and effectors for simulation and real robot. Appropriate nodes are being launched either supporting real robot environment:<br/>
+virtual_effectors, virtual_receptors, real_receptors, [elektron-real-effectors](https://github.com/dudekw/elektron-real-effectors/wiki). The division is based on Embodied Agent approach []. There are separate real receptors and effectors for simulation and real robot. Appropriate nodes are being launched either supporting real robot environment:<br/>
 
 `roslaunch elektron_bringup elektron_robot.launch`<br/>
 
@@ -48,7 +48,7 @@ Specifies Elektron robot compartments and their phisical parameters. This packag
 * `robots` - Possible elektron base configuration descriptions,
 * `urdf` - Sensors and other compartments of Elektron base macros,
 
-### elektron_gazebo
+### elektron-simulation
 Enables simulation of Elektron robot in gazebo simulator. Contains launch files, scripts and exemplary worlds.  **Supported Gazebo version > 5**.
 
 ### elektron_tower
@@ -66,8 +66,6 @@ moveJoints:
 ### elektron_navigation
 _To do_
 ### elektron_control
-_To do_
-### rapp_api_elektron
 _To do_
 ### elektron_rapps
 _To do_
