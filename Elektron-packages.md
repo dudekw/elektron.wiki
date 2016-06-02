@@ -49,7 +49,7 @@ Specifies Elektron robot compartments and their phisical parameters. This packag
 * `urdf` - Sensors and other compartments of Elektron base macros,
 
 ### elektron-simulation
-Enables simulation of Elektron robot in gazebo simulator. Contains launch files, scripts and exemplary worlds.  **Supported Gazebo version > 5**.
+Enables simulation of Elektron robot in gazebo simulator. Contains launch files, scripts and exemplary worlds.  **Supported Gazebo version > 5**. Detailed description of Elektron simulation package can be found in elektron-simulation [wiki](https://github.com/dudekw/elektron-simulation/wiki). 
 
 ### elektron_tower
 Elektron tower core driver. Publishes ROS service of _moveTower_ type to control Elektron tower device. The device address is specified in param/elektron_tower.yaml file.  
@@ -64,8 +64,14 @@ moveJoints:
 **This call will set only yaw orientation of tower**. One needs to specify joints names in _moveJoints_ element. Controller will set joints that were specified in _moveJoints_ field only.
  
 ### elektron_navigation
-_To do_
+
+This package consists of several configuration files for ROS navigation stack packages.
+
 ### elektron_control
-_To do_
+
+Elektron is controlled by several efford controllers, position controllers and base controller. This package consists of ros_control configuration files, controllers urdf files and launch files.
+
+
 ### elektron_rapps
-_To do_
+
+This package encloses exemplary applications for Elektron robot. Applications use RAPP system and its libraries to make Elektron robot fulfill desired goals.
