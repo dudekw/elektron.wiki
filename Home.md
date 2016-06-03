@@ -2,8 +2,8 @@
 ## List of contents
 1. [General information](https://github.com/dudekw/elektron/wiki/#general-information)
 2. [Elektron description](https://github.com/dudekw/elektron/wiki/#elektron-description)
- * [Hardware](https://github.com/dudekw/elektron/wiki/#hardware)
- * [Software](https://github.com/dudekw/elektron/wiki/#software)
+ * [Base](https://github.com/dudekw/elektron/wiki/#base)
+ * [Tower](https://github.com/dudekw/elektron/wiki/#tower)
 3. [Elektron applications](https://github.com/dudekw/elektron/wiki/#elektron-applications)
  * <a href="http://robotyka.ia.pw.edu.pl/robots/elektron/" target="_blank">Elektron videos</a>
 
@@ -20,10 +20,15 @@ This repository consists of several packages that enclose Elektron robot functio
  
 ## Elektron description
 
-### Hardware
 
-### Software
+### Base
 
-## Elektron applications
+### Tower
+
+It ia a add-on to the Elektron base. It consists of one Kinect sensor on its top and a head with two degrees of freedom in the middle. The head can be equipped with any vision sensor (Elektron simulation supports Kinect and RGB camera only!). The head is being driven by two servomotors in yaw and pitch orientation. The elektron_tower package consists of the head real effector. It sets desired absolute position of the head joints to the head controlling device. 
+
+Additionally the tower is equipped with two speakers at the bottom and microphone on its top. These devices are controlled by [textToSpeach and speachRecognition package](https://github.com/mfigat/rapp_fake_robot).
+
+
 
 ### <a href="http://robotyka.ia.pw.edu.pl/robots/elektron/" target="_blank">Elektron videos</a>
