@@ -5,7 +5,7 @@
  * [Hardware](https://github.com/dudekw/elektron/wiki/#hardware)
  * [Software](https://github.com/dudekw/elektron/wiki/#software)
 3. [Elektron applications](https://github.com/dudekw/elektron/wiki/#elektron-applications)
- * <a href="http://robotyka.ia.pw.edu.pl/robots/elektron/" target="_blank">Elektron movies</a>
+ * <a href="http://robotyka.ia.pw.edu.pl/robots/elektron/" target="_blank">Elektron videos</a>
 
 ## General information
 
@@ -25,3 +25,5 @@ This repository consists of several packages that enclose Elektron robot functio
 ### Software
 
 ## Elektron applications
+
+### <a href="http://robotyka.ia.pw.edu.pl/robots/elektron/" target="_blank">Elektron videos</a>
